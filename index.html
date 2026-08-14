@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minuri Wickramasinghe | Portfolio</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- FIXED BACKGROUND ANIMATION (Wave & Glowing Particles) -->
+    <canvas id="neuralCanvas"></canvas>
+
+    <!-- ================= NAVBAR ================= -->
+    <div class="navbar-wrapper">
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                <div class="logo-badge"><i class="fa-solid fa-code"></i></div>
+                <span class="logo-text">Minuri<span class="logo-dot">.</span></span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-item">Home</a>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#education" class="nav-item">Education</a>
+                <a href="#skills" class="nav-item">Skills</a>
+                <a href="#projects" class="nav-item">Projects</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </div>
+
+            <!-- LET'S TALK BUTTON -->
+            <div class="nav-btn-wrapper">
+                <a href="#contact" class="btn btn-nav">Let's Talk</a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </div>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero section" id="home">
+        <div class="hero-orb orb-one"></div>
+        <div class="hero-orb orb-two"></div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fa-solid fa-graduation-cap badge-icon"></i>
+                <span class="badge-dot"></span>
+                <span>Undergraduate | University of Vavuniya</span>
+            </div>
+
+            <p class="greeting-text">Hello, It's me</p>
+            <h1>Minuri <br><span class="gradient-text">Wickramasinghe</span></h1>
+
+            <p class="hero-description">
+                BICT undergraduate at the <strong>University of Vavuniya</strong>, passionate about Artificial Intelligence, Data Science, and building intelligent technology solutions for the future.
+            </p>
+
+            <!-- SOCIAL LINKS -->
+            <div class="social-links">
+                <!-- <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a> -->
+                <a href="https://wa.me/94775657838" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://github.com/MinuriWickramasinghe" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com/in/minuri-wickramasinghe-01452b375" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+
+            <div class="hero-actions">
+                <a href="C:\Users\tharu\OneDrive\Desktop\Minuri\AI ML Projects\Portfolio (2)\Portfolio\assets\CV.pdf" class="btn btn-primary" download>
+                    <i class="fa-solid fa-download"></i> Download CV
+                </a>
+                <a href="#projects" class="btn btn-ghost">
+                    View My Work <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="mini-stats">
+                <div class="mini-stat">
+                    <div class="stat-icon"><i class="fa-solid fa-building-columns"></i></div>
+                    <div class="stat-content">
+                        <strong>University of Vavuniya</strong>
+                        <small>Sri Lanka</small>
+                    </div>
+                </div>
+
+                <div class="mini-stat">
+                    <div class="stat-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                    <div class="stat-content">
+                        <strong>BICT (Hons)</strong>
+                        <small>Undergraduate</small>
+                    </div>
+                </div>
+
+                <div class="mini-stat">
+                    <div class="stat-icon"><i class="fa-solid fa-brain"></i></div>
+                    <div class="stat-content">
+                        <strong>AI &amp; Data Science</strong>
+                        <small>Specialization Focus</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="photo-container">
+                <div class="photo-glow-ring"></div>
+                <div class="photo-circle">
+                    <img src="./assets/profile.png" alt="Minuri Wickramasinghe" onerror="this.style.display='none';">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="section" id="about">
+        <div class="section-label">ABOUT ME</div>
+        
+        <div class="about-grid">
+            <div class="neural-card">
+                <div class="neural-brain-box">
+                    <canvas id="aboutBrainCanvas"></canvas>
+                    <div class="hud-overlay">
+                        <span class="hud-corner top-left"></span>
+                        <span class="hud-corner top-right"></span>
+                        <span class="hud-corner bottom-left"></span>
+                        <span class="hud-corner bottom-right"></span>
+                        <div class="hud-scanner"></div>
+                    </div>
+                </div>
+
+                <div class="about-profile-preview">
+                    <div class="info-row">
+                        <span class="info-label">Degree:</span>
+                        <span class="info-val">BICT (Hons) Undergraduate</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">University:</span>
+                        <span class="info-val">University of Vavuniya</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Focus Area:</span>
+                        <span class="info-val">AI, ML &amp; Data Science</span>
+                    </div>
+                </div>
+
+                <div class="dev-terminal-widget">
+                    <div class="terminal-head">
+                        <div class="terminal-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="terminal-title">minuri@vau-node:~</span>
+                    </div>
+                    <div class="terminal-content">
+                        <div class="terminal-line">
+                            <span class="prompt">$</span> <span class="cmd">cat current_focus.json</span>
+                        </div>
+                        <div class="terminal-response">
+                            <span class="json-key">"status"</span>: <span class="json-val">"Active Student & Researcher"</span>,<br>
+                            <span class="json-key">"interests"</span>: [<span class="json-val">"Computer Vision"</span>, <span class="json-val">"NLP"</span>],<br>
+                            <span class="json-key">"location"</span>: <span class="json-val">"Vavuniya, Sri Lanka"</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="network-tech-pills">
+                    <span class="pill"><i class="fa-solid fa-brain"></i> AI Enthusiast</span>
+                    <span class="pill"><i class="fa-solid fa-code"></i> Developer</span>
+                    <span class="pill"><i class="fa-solid fa-chart-line"></i> Data Analytics</span>
+                </div>
+            </div>
+
+            <div class="about-text">
+                <div class="section-heading">
+                    <h2>Beyond the Code, <span>Learning, Building &amp; Growing</span></h2>
+                </div>
+                
+                <p>
+                    I am an Information and Communication Technology undergraduate at the <strong>University of Vavuniya</strong>, deeply passionate about building intelligent systems and solving complex problems through artificial intelligence, machine learning, and modern software design.
+                </p>
+
+                <div class="about-pillars">
+                    <div class="pillar-item">
+                        <div class="pillar-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <div>
+                            <h4>AI &amp; Machine Learning</h4>
+                            <p>Building predictive algorithms and deep learning solutions.</p>
+                        </div>
+                    </div>
+
+                    <div class="pillar-item">
+                        <div class="pillar-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div>
+                            <h4>Software Engineering</h4>
+                            <p>Developing scalable web platforms and data pipelines.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-pills">
+                    <span>Python</span>
+                    <span>Machine Learning</span>
+                    <span>Data Analysis</span>
+                    <span>Web Technologies</span>
+                    <span>SQL</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= EDUCATION SECTION ================= -->
+    <section class="section" id="education">
+        <div class="section-label">EDUCATION</div>
+        <div class="section-heading centered">
+            <h2>Academic <span>Journey</span></h2>
+        </div>
+        <div class="timeline">
+            
+            <div class="timeline-card uni-card">
+                <div class="card-top-bar">
+                    <span class="timeline-year"><i class="fa-regular fa-calendar"></i> 2024 - Present</span>
+                    
+                    <div class="gpa-hero-box">
+                        <div class="gpa-icon-wrapper">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <div class="gpa-text-group">
+                            <span class="gpa-label">CURRENT GPA</span>
+                            <div class="gpa-score">
+                                <span class="gpa-num">3.66</span><span class="gpa-max">/4.0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>Bachelor of Information and Communication Technology (BICT)</h3>
+                
+                <div class="institution-details">
+                    <div class="inst-row">
+                        <i class="fa-solid fa-university inst-icon"></i>
+                        <div>
+                            <strong>Faculty of Technological Studies</strong>
+                            <p>Department of Information &amp; Communication Technology</p>
+                        </div>
+                    </div>
+                    <p class="institution-sub"><i class="fa-solid fa-location-dot"></i> University of Vavuniya, Sri Lanka</p>
+                </div>
+
+                <p class="education-desc">
+                    Pursuing an advanced honors degree program specializing in intelligent computing systems, enterprise databases, and modern software architectures with consistent academic excellence.
+                </p>
+                
+                <div class="coursework-section">
+                    <strong class="coursework-title"><i class="fa-solid fa-code-branch"></i> Core Modules &amp; Specializations:</strong>
+                    <div class="tags">
+                        <span><i class="fa-brands fa-python"></i> Python Programming</span>
+                        <span><i class="fa-solid fa-diagram-project"></i> Systems Analysis &amp; Design</span>
+                        <span><i class="fa-solid fa-database"></i> Database Management Systems</span>
+                        <span><i class="fa-solid fa-cubes"></i> Object-Oriented Programming</span>
+                        <span><i class="fa-solid fa-network-wired"></i> Data Structures &amp; Algorithms</span>
+                        <span><i class="fa-solid fa-globe"></i> Web Application Development</span>
+                        <span><i class="fa-solid fa-gears"></i> Software Engineering</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-card">
+                <div class="card-top-bar">
+                    <span class="timeline-year"><i class="fa-regular fa-calendar"></i> 2020 - 2022</span>
+                    <span class="stream-badge"><i class="fa-solid fa-dna"></i> Biosystems Tech Stream</span>
+                </div>
+                <h3>G.C.E. Advanced Level (A/L)</h3>
+                <h4 class="school-title"><i class="fa-solid fa-school"></i> Hewaheta Central College</h4>
+                <p class="education-desc">
+                    Successfully completed secondary education in the Biosystems Technology stream, establishing a strong base in applied technology, analytical reasoning, and computer studies.
+                </p>
+                
+                <div class="coursework-section">
+                    <strong class="coursework-title"><i class="fa-solid fa-layer-group"></i> Main Subjects:</strong>
+                    <div class="tags">
+                        <span>Biosystems Technology</span>
+                        <span>Science for Technology</span>
+                        <span>Information &amp; Communication Technology (ICT)</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section class="section" id="skills">
+        <div class="section-label">SKILLS</div>
+        <div class="section-heading centered">
+            <h2>Technical &amp; Personal <span>Expertise</span></h2>
+        </div>
+        
+        <div class="skills-wrapper">
+            <div class="skill-category-card">
+                <div class="category-header">
+                    <div class="category-icon"><i class="fa-solid fa-code"></i></div>
+                    <div>
+                        <h3>Languages</h3>
+                        <p>Core Programming</p>
+                    </div>
+                </div>
+                <div class="skills-chip-grid">
+                    <div class="skill-chip"><i class="devicon-python-plain"></i> Python</div>
+                    <div class="skill-chip"><i class="devicon-java-plain"></i> Java</div>
+                    <div class="skill-chip"><i class="devicon-csharp-plain"></i> C#</div>
+                    <div class="skill-chip"><i class="devicon-cplusplus-plain"></i> C++</div>
+                    <div class="skill-chip"><i class="devicon-c-plain"></i> C</div>
+                    <div class="skill-chip"><i class="devicon-javascript-plain"></i> JavaScript</div>
+                </div>
+            </div>
+
+            <div class="skill-category-card">
+                <div class="category-header">
+                    <div class="category-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <div>
+                        <h3>Web Technologies</h3>
+                        <p>Frontend &amp; Backend</p>
+                    </div>
+                </div>
+                <div class="skills-chip-grid">
+                    <div class="skill-chip"><i class="devicon-html5-plain"></i> HTML5</div>
+                    <div class="skill-chip"><i class="devicon-css3-plain"></i> CSS3</div>
+                    <div class="skill-chip"><i class="devicon-react-original"></i> React</div>
+                    <div class="skill-chip"><i class="devicon-nodejs-plain"></i> Node.js</div>
+                    <div class="skill-chip"><i class="devicon-express-original"></i> ExpressJS</div>
+                    <div class="skill-chip"><i class="devicon-tailwindcss-plain"></i> Tailwind</div>
+                    <div class="skill-chip"><i class="fa-solid fa-network-wired"></i> REST API</div>
+                </div>
+            </div>
+
+            <div class="skill-category-card">
+                <div class="category-header">
+                    <div class="category-icon"><i class="fa-solid fa-brain"></i></div>
+                    <div>
+                        <h3>AI &amp; Databases</h3>
+                        <p>Intelligent Systems</p>
+                    </div>
+                </div>
+                <div class="skills-chip-grid">
+                    <div class="skill-chip"><i class="fa-solid fa-robot"></i> Machine Learning</div>
+                    <div class="skill-chip"><i class="fa-solid fa-network-wired"></i> Deep Learning</div>
+                    <div class="skill-chip"><i class="fa-solid fa-chart-line"></i> Data Analytics</div>
+                    <div class="skill-chip"><i class="devicon-mongodb-plain"></i> MongoDB</div>
+                    <div class="skill-chip"><i class="devicon-mysql-plain"></i> MySQL</div>
+                </div>
+            </div>
+
+            <div class="skill-category-card">
+                <div class="category-header">
+                    <div class="category-icon"><i class="fa-solid fa-user-gear"></i></div>
+                    <div>
+                        <h3>Soft Skills</h3>
+                        <p>Professional Traits</p>
+                    </div>
+                </div>
+                <div class="skills-chip-grid">
+                    <div class="skill-chip"><i class="fa-solid fa-comments"></i> Communication</div>
+                    <div class="skill-chip"><i class="fa-solid fa-lightbulb"></i> Problem Solving</div>
+                    <div class="skill-chip"><i class="fa-solid fa-users"></i> Teamwork</div>
+                    <div class="skill-chip"><i class="fa-solid fa-crown"></i> Leadership</div>
+                    <div class="skill-chip"><i class="fa-solid fa-puzzle-piece"></i> Critical Thinking</div>
+                    <div class="skill-chip"><i class="fa-solid fa-clock"></i> Time Management</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section class="section" id="projects">
+        <div class="section-label">PROJECTS</div>
+        <div class="section-heading centered">
+            <h2>Featured <span>Projects</span></h2>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- PROJECT 1 -->
+            <div class="project-card">
+                <div class="project-top">
+                    <div class="project-category-badge">
+                        <i class="fa-solid fa-brain"></i> AI / ML Project
+                    </div>
+                    <div class="project-links">
+                        <a href="https://minurikavindani.pythonanywhere.com" target="_blank" class="live-demo-btn">
+                            <i class="fa-solid fa-play"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/MinuriWickramasinghe/iris-flower-classifier.git" target="_blank" class="github-icon-link" aria-label="GitHub Link">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-image-box">
+                    <img src="./assets/iris.png" alt="Iris Vision Lab" onerror="this.src='https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=600&q=80'">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title-large">Iris Vision Lab</h3>
+                    <p>A machine learning web application that predicts Iris flower species based on measurements using a KNN classification model and Flask framework.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Machine Learning</span>
+                        <span>Flask</span>
+                        <span>Scikit-Learn</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 2 -->
+            <div class="project-card">
+                <div class="project-top">
+                    <div class="project-category-badge">
+                        <i class="fa-solid fa-brain"></i> AI / ML Project
+                    </div>
+                    <div class="project-links">
+                        <a href="https://kavindyawick.pythonanywhere.com" target="_blank" class="live-demo-btn">
+                            <i class="fa-solid fa-play"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/MinuriWickramasinghe/student-performance-predictor.git" target="_blank" class="github-icon-link" aria-label="GitHub Link">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-image-box">
+                    <img src="./assets/student.png" alt="Student Performance Predictor" onerror="this.src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80'">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title-large">Student Performance Predictor</h3>
+                    <p>A machine learning web application that predicts and classifies a student's academic performance into Good, Average, or Poor categories.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>ML Model</span>
+                        <span>Scikit-Learn</span>
+                        <span>MySQL</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 3 -->
+            <div class="project-card">
+                <div class="project-top">
+                    <div class="project-category-badge web-badge">
+                        <i class="fa-solid fa-globe"></i> Full-Stack App
+                    </div>
+                    <div class="project-links">
+                        <a href="https://campus-study-planner-vgpf.vercel.app" target="_blank" class="live-demo-btn">
+                            <i class="fa-solid fa-play"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/MinuriWickramasinghe/campus-study-planner.git" target="_blank" class="github-icon-link" aria-label="GitHub Link">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-image-box">
+                    <img src="./assets/planner.png" alt="Campus Study Planner" onerror="this.src='https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80'">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title-large">Campus Study Planner</h3>
+                    <p>A modern full-stack study task management application for university students to organize assignments, deadlines, priorities, and study tasks seamlessly.</p>
+                    <div class="project-tags">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>Express</span>
+                        <span>MongoDB</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="section" id="contact">
+        <div class="section-label">CONTACT</div>
+        <div class="section-heading centered">
+            <h2>Get In <span>Touch</span></h2>
+        </div>
+
+        <div class="contact-container">
+            <!-- Direct Contact Info Cards -->
+            <div class="contact-info-cards">
+                
+                <!-- Email Card (Whole card is clickable) -->
+                <a href="mailto:minurikavindani@gmail.com" class="contact-card">
+                    <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div>
+                        <h4>Email Me</h4>
+                        <p>minurikavindani@gmail.com</p>
+                    </div>
+                </a>
+
+                <!-- WhatsApp / Call Card (Whole card is clickable) -->
+                <a href="https://wa.me/94775657838" target="_blank" class="contact-card">
+                    <div class="contact-card-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div>
+                        <h4>Call / WhatsApp</h4>
+                        <p>+94 77 565 7838</p>
+                    </div>
+                </a>
+
+                <!-- Location Card -->
+                <div class="contact-card">
+                    <div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Vavuniya / Kandy, Sri Lanka</p>
+                    </div>
+                </div>
+
+                <div class="social-pills-wrapper">
+                    <a href="https://linkedin.com/in/minuri-wickramasinghe-01452b375" target="_blank" class="social-pill linkedin-pill">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/MinuriWickramasinghe" target="_blank" class="social-pill github-pill">
+                        <i class="fa-brands fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Interactive Form -->
+            <div class="contact-form-card">
+                <form id="contactForm" action="https://formspree.io/f/xbgryvkq" method="POST">
+                    <div class="form-group">
+                        <input type="text" name="name" id="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" id="email" required placeholder="Your Email">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" id="subject" required placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" id="message" rows="5" required placeholder="Your Message..."></textarea>
+                    </div>
+                    <button type="submit" id="submitBtn" class="btn btn-primary submit-btn">
+                        <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                    <div id="formStatus" class="form-status-msg"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            
+            <!-- Left: Logo & Bio -->
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <div class="logo-badge"><i class="fa-solid fa-code"></i></div>
+                    <span class="logo-text">Minuri<span class="logo-dot">.</span></span>
+                </a>
+                <p class="footer-bio">
+                    BICT (Hons) Undergraduate at University of Vavuniya. Passionate about AI, Data Science &amp; Intelligent Systems.
+                </p>
+            </div>
+
+            <!-- Middle: Quick Navigation Links -->
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Right: Social Media Connections -->
+            <div class="footer-socials">
+                <h4>Connect With Me</h4>
+                <div class="footer-social-icons">
+                    <a href="https://linkedin.com/in/minuri-wickramasinghe-01452b375" target="_blank" aria-label="LinkedIn" class="footer-icon linkedin">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/MinuriWickramasinghe" target="_blank" aria-label="GitHub" class="footer-icon github">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="mailto:minurikavindani@gmail.com" aria-label="Email" class="footer-icon email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                    <a href="https://wa.me/94775657838" target="_blank" aria-label="WhatsApp" class="footer-icon whatsapp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 Minuri Wickramasinghe. All rights reserved.</p>
+            <a href="#home" class="back-to-top" title="Back to Top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
